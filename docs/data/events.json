@@ -1203,44 +1203,6 @@
   "delisted": false
  },
  {
-  "id": "artmate:100302",
-  "source": "artmate",
-  "source_label": "art-mate 藝文平台",
-  "source_type": "活動平台",
-  "title": "陳校長免費補習天地《2026為我喝彩 – 萬聖節篇》藝術作品展",
-  "url": "https://www.art-mate.net/doc/100302",
-  "kind": "活動",
-  "categories": [
-   "視覺藝術",
-   "展覽"
-  ],
-  "tags": [
-   "免費"
-  ],
-  "organiser": "陳校長免費補習天地",
-  "venue": "賽馬會創意藝術中心 中央庭園",
-  "region": "香港",
-  "start_date": "2026-10-25",
-  "end_date": "2026-10-29",
-  "date_text": "2026-10-25 ( 12:30 PM ) / 2026-10-25 ( 12:30 PM ~ 10:00 PM )",
-  "time_text": "12:30 PM",
-  "deadline": null,
-  "audience": "",
-  "age_min": null,
-  "age_max": null,
-  "is_free": true,
-  "fee_text": "免費",
-  "deposit": "",
-  "apply_url": "",
-  "enquiry": "info@art-mate.net",
-  "summary": "更多詳情：https://www.jccac.org.hk/?a=group&id=c_1&cat_id=28.=future&doc_id=10053",
-  "image": "https://cdn.art-mate.net/uploads/artmate/202609/thumbnail/20260917_182606_0ElyowZNtr_p_300_0.jpg",
-  "updated": null,
-  "scraped_at": "2026-10-22",
-  "first_seen": "2026-10-20",
-  "delisted": false
- },
- {
   "id": "erb:3D打印技術II證書4103",
   "source": "erb",
   "source_label": "僱員再培訓局 ERB",
@@ -1390,7 +1352,7 @@
   "summary": "全日制職業專才教育，完成後提供就業跟進服務。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-11-28",
+  "scraped_at": "2026-11-29",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -1428,7 +1390,7 @@
   "summary": "青年培育計劃課程及青年特色課程；部分設培訓津貼，實際安排以課程頁面為準。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-11-28",
+  "scraped_at": "2026-11-29",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -2375,7 +2337,7 @@
   "summary": "一站式職前培訓、工作實習、在職培訓同就業支援；由註冊社工做就業顧問，提供 12 個月個案跟進。修畢課程出席率達 80% 可領培訓津貼。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-11-28",
+  "scraped_at": "2026-11-29",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -2449,7 +2411,7 @@
   "summary": "提供就業及自僱支援服務、職業講座同一對一諮詢。可經網站預約或直接經勞工處申請。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-11-28",
+  "scraped_at": "2026-11-29",
   "first_seen": "2026-07-11",
   "delisted": false
  }
