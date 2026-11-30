@@ -1038,46 +1038,6 @@
   "delisted": false
  },
  {
-  "id": "artmate:100243",
-  "source": "artmate",
-  "source_label": "art-mate 藝文平台",
-  "source_type": "活動平台",
-  "title": "舞蹈劇場《水色》演前工作坊：舞蹈創作x 藝術療癒",
-  "url": "https://www.art-mate.net/doc/100243",
-  "kind": "活動",
-  "categories": [
-   "舞蹈",
-   "視覺藝術",
-   "工作坊"
-  ],
-  "tags": [
-   "活動",
-   "身心靈"
-  ],
-  "organiser": "霏主流",
-  "venue": "舞蹈劇場《水色》演前工作坊：舞蹈創作x 藝術療癒",
-  "region": "香港",
-  "start_date": "2026-10-16",
-  "end_date": "2026-10-30",
-  "date_text": "2026-10-16 ( 7:00 PM ~ 10:00 PM ) / 2026-10-30 ( 7:00 PM ~ 10:00 PM )",
-  "time_text": "7:00 PM ~ 10:00 PM",
-  "deadline": null,
-  "audience": "",
-  "age_min": null,
-  "age_max": null,
-  "is_free": false,
-  "fee_text": "HKD 750/堂",
-  "deposit": "",
-  "apply_url": "",
-  "enquiry": "dreamoftomorrowhk@gmail.com",
-  "summary": "記憶，並沒有因時間的流逝而褪色；相反，漸漸地沉澱成一種渾然天成的色彩。繼2024年《如．是．微塵》之後，編舞林玥霏（Faye Lam）與戲劇及形體動作治療師黃靜嫺（Dorothy Wong）再度𢹂手合作，帶來舞蹈創作與藝術療癒全新體驗！由Faye編舞的《水色》舞蹈劇場將於今年11 月上演，我們可透過手舞足蹈去表達情感，也可透過畫筆表達心情。當舞蹈與水色相遇，又會擦出什麼火花？在舞動／筆觸／顏色、一動一靜之間，探索身體與人際關係，以及與自己的親密對話。是次工作坊，Faye會分享《水色》及過往舞蹈作品的創作歷程，讓參加者親身體驗互動創作。Dorothy 擷取",
-  "image": "https://cdn.art-mate.net/uploads/artmate/202609/thumbnail/20260916_175814_JLKuMHx4ft_p_300_0.jpg",
-  "updated": null,
-  "scraped_at": "2026-10-17",
-  "first_seen": "2026-10-14",
-  "delisted": true
- },
- {
   "id": "artmate:100101",
   "source": "artmate",
   "source_label": "art-mate 藝文平台",
@@ -1352,7 +1312,7 @@
   "summary": "全日制職業專才教育，完成後提供就業跟進服務。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-11-29",
+  "scraped_at": "2026-11-30",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -1390,7 +1350,7 @@
   "summary": "青年培育計劃課程及青年特色課程；部分設培訓津貼，實際安排以課程頁面為準。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-11-29",
+  "scraped_at": "2026-11-30",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -2337,7 +2297,7 @@
   "summary": "一站式職前培訓、工作實習、在職培訓同就業支援；由註冊社工做就業顧問，提供 12 個月個案跟進。修畢課程出席率達 80% 可領培訓津貼。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-11-29",
+  "scraped_at": "2026-11-30",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -2411,7 +2371,7 @@
   "summary": "提供就業及自僱支援服務、職業講座同一對一諮詢。可經網站預約或直接經勞工處申請。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-11-29",
+  "scraped_at": "2026-11-30",
   "first_seen": "2026-07-11",
   "delisted": false
  }
