@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-19T01:07:07Z",
- "total": 317,
- "upcoming": 87,
+ "generated_at": "2026-12-20T00:32:46Z",
+ "total": 323,
+ "upcoming": 67,
  "sources": {
   "youth_gov": "0（保留舊資料，請檢查 selector）",
-  "artmate": 178,
+  "artmate": 172,
   "eventbrite": "0（保留舊資料，請檢查 selector）",
   "erb": "0（保留舊資料，請檢查 selector）",
   "estart": "0（保留舊資料，請檢查 selector）",
@@ -14,7 +14,6 @@
   "art-mate 藝文平台",
   "僱員再培訓局 ERB",
   "勞工處 展翅計劃",
-  "勞工處 青年就業起點",
-  "政府青少年網站"
+  "勞工處 青年就業起點"
  ]
 }
