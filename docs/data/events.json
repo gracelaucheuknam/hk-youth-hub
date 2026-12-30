@@ -2259,43 +2259,6 @@
   "delisted": true
  },
  {
-  "id": "artmate:101873",
-  "source": "artmate",
-  "source_label": "art-mate 藝文平台",
-  "source_type": "活動平台",
-  "title": "Kenix in the handmadeland 聖誕花環 刺繡工作坊",
-  "url": "https://www.art-mate.net/doc/101873",
-  "kind": "活動",
-  "categories": [
-   "工作坊"
-  ],
-  "tags": [
-   "手作DIY"
-  ],
-  "organiser": "Kenix in the handmadeland",
-  "venue": "Kenix in the handmadeland 聖誕花環 刺繡工作坊",
-  "region": "香港",
-  "start_date": "2026-11-28",
-  "end_date": "2026-11-29",
-  "date_text": "2026-11-28 , 12-05 , 12-08 , 12-13 , 12-15 , 12-20 ( 3:00 PM ~ 5:00 PM ) / 2026-11-29 , 12-02 , 12-06 , 12-09 , 12-12 , 12-19 ( 11:00 AM ~ 1:00 PM )",
-  "time_text": "3:00 PM ~ 5:00 PM",
-  "deadline": null,
-  "audience": "",
-  "age_min": null,
-  "age_max": null,
-  "is_free": false,
-  "fee_text": "HKD 750 /位（已包含所有材料、工具借用及 2 堂教學費）",
-  "deposit": "",
-  "apply_url": "",
-  "enquiry": "",
-  "summary": "今年聖誕節，本地手作品牌 Kenix in the handmadeland 創辦人兼刺繡藝術家 Kenix運用豐富的刺繡與立體手作技巧，原創了一份充滿心意、獨一無二、非一般mass production級別的聖誕禮物 ——「 刺繡聖誕花環」。在課堂中，Kenix會帶領學員學習打造花環的蓬鬆毛冷基底、刺繡聖誕小吊飾、亮片和客製節慶字句。Kenix更特意設計刺繡花環與刺繡框一體成形，令刺繡框為花環加點木質氣息之餘，完成後直接掛起裝飾佈置。工作坊將於11月尾至12月中舉行，分開兩節課堂進行，好讓大家都可以輕鬆上手，在聖誕節前能完成，作為聖誕禮物或自家佈置用，",
-  "image": "https://media.art-mate.net/uploads/artmate/202611/thumbnail/20261106_135836_TiWBvlkPQa_p_300_0.png",
-  "updated": null,
-  "scraped_at": "2026-12-20",
-  "first_seen": "2026-12-20",
-  "delisted": true
- },
- {
   "id": "artmate:102094",
   "source": "artmate",
   "source_label": "art-mate 藝文平台",
@@ -13295,7 +13258,7 @@
   "summary": "全日制職業專才教育，完成後提供就業跟進服務。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-12-29",
+  "scraped_at": "2026-12-30",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -13333,7 +13296,7 @@
   "summary": "青年培育計劃課程及青年特色課程；部分設培訓津貼，實際安排以課程頁面為準。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-12-29",
+  "scraped_at": "2026-12-30",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -14280,7 +14243,7 @@
   "summary": "一站式職前培訓、工作實習、在職培訓同就業支援；由註冊社工做就業顧問，提供 12 個月個案跟進。修畢課程出席率達 80% 可領培訓津貼。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-12-29",
+  "scraped_at": "2026-12-30",
   "first_seen": "2026-07-11",
   "delisted": false
  },
@@ -14354,7 +14317,7 @@
   "summary": "提供就業及自僱支援服務、職業講座同一對一諮詢。可經網站預約或直接經勞工處申請。",
   "image": "",
   "updated": null,
-  "scraped_at": "2026-12-29",
+  "scraped_at": "2026-12-30",
   "first_seen": "2026-07-11",
   "delisted": false
  }
